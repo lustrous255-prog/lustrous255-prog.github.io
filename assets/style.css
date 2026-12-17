@@ -297,15 +297,15 @@ td .r{color:#A8433A; font-weight:700}
 /* figures */
 figure{margin:28px 0}
 figure img, figure video{
-  border-radius:var(--radius); box-shadow:var(--shadow); width:100%;
+  border-radius:var(--radius); box-shadow:var(--shadow); width:100%; height:auto;
 }
 figure.portrait img{
-  width:auto; max-width:360px; margin:0 auto;
+  width:auto; max-width:420px; margin:0 auto;
 }
 figcaption{
   margin-top:10px; font-size:13px; color:var(--muted); text-align:center; line-height:1.6;
 }
-video{display:block; background:#000; border-radius:var(--radius)}
+video{display:block; height:auto; background:#000; border-radius:var(--radius)}
 
 /* download box */
 .download{
