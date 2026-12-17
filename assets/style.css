@@ -218,6 +218,7 @@ img{max-width:100%; height:auto; display:block}
   background:var(--sage-soft); color:#4F5F46;
 }
 .tag.njob{background:var(--accent-soft); color:var(--accent-deep)}
+.tag.novel{background:#EFE7F7; color:#5B3F7A}
 
 .article-body{font-size:17px}
 .article-body > *:first-child{margin-top:0}
