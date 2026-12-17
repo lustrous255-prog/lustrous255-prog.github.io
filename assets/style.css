@@ -414,7 +414,7 @@ details.faq p{margin:12px 0 0; font-size:15.5px; color:var(--ink-soft)}
 .work-hero{
   max-width:var(--wrap-wide); margin:0 auto;
   padding:52px 20px 30px;
-  display:grid; grid-template-columns:288px 1fr; gap:40px; align-items:center;
+  display:grid; grid-template-columns:252px 1fr; gap:44px; align-items:center;
 }
 .work-hero .poster{
   border-radius:20px; overflow:hidden;
@@ -422,7 +422,7 @@ details.faq p{margin:12px 0 0; font-size:15.5px; color:var(--ink-soft)}
   border:1px solid var(--line); background:var(--bg-deep);
   transform:rotate(-1.2deg);
 }
-.work-hero .poster img{width:100%; height:auto; display:block}
+.work-hero .poster img{width:100%; height:auto; display:block; aspect-ratio:2/3; object-fit:cover}
 .work-hero .eyebrow{
   display:inline-block; font-size:12.5px; letter-spacing:.06em; font-weight:700;
   color:#5B3F7A; background:#EFE7F7;
@@ -522,7 +522,7 @@ details.faq p{margin:12px 0 0; font-size:15.5px; color:var(--ink-soft)}
     grid-template-columns:1fr; gap:24px; padding:34px 20px 24px;
     justify-items:center; text-align:center;
   }
-  .work-hero .poster{max-width:250px; transform:none}
+  .work-hero .poster{max-width:214px; transform:none}
   .work-hero .work-facts, .work-hero .cta-row{justify-content:center}
   .work-hero h1 br{display:none}
 }
