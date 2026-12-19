@@ -28,7 +28,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#FBF7F1">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261217f">
+<link rel="stylesheet" href="../assets/style.css?v=20261219a">
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
@@ -128,11 +128,46 @@
   .ep-foot .list-btn:hover{background:var(--accent-deep); text-decoration:none}
   .ep-foot .hint{margin:16px 0 0; font-size:12.5px; color:#9C8B7D}
 
+  /* 30초 실사 웹드라마 티저 */
+  .teaser{
+    margin:0 0 36px; padding:22px 20px 20px;
+    background:
+      radial-gradient(120% 80% at 50% 0%, rgba(95,200,232,.12), transparent 60%),
+      linear-gradient(170deg,#FFF9F2,#F6EBDF);
+    border:1px solid #EDDCCB; border-radius:18px;
+    text-align:center;
+  }
+  .teaser .teaser-kicker{
+    display:inline-block; margin:0 0 10px; padding:4px 11px;
+    font-size:11px; font-weight:800; letter-spacing:.14em; line-height:1.5;
+    color:#7FD9F2; background:#141C26;
+    border:1px solid #2B4155; border-radius:999px;
+  }
+  .teaser h2{
+    margin:0 0 16px; font-size:clamp(18px, 4.4vw, 21px); line-height:1.4;
+    letter-spacing:-0.03em; font-weight:800; color:var(--ink);
+  }
+  .teaser-frame{
+    width:100%; max-width:360px; margin:0 auto;
+    border-radius:12px; overflow:hidden;
+    border:1px solid #2B4155; background:#0E141C;
+    box-shadow:0 2px 4px rgba(12,24,36,.12), 0 20px 34px -20px rgba(12,24,36,.55);
+  }
+  .teaser video{
+    display:block; width:100%; max-width:360px; height:auto;
+    aspect-ratio:9 / 16; border-radius:12px; background:#0E141C;
+  }
+  .teaser .teaser-cap{
+    margin:12px auto 0; max-width:360px;
+    font-size:13px; line-height:1.65; color:var(--muted);
+  }
+
   @media (max-width:560px){
     .novel-body{font-size:17.5px; line-height:1.98}
     .sys{font-size:15px; padding:14px 15px}
     .sys p{font-size:15px}
     .sys .big{font-size:15.5px}
+    .teaser{padding:18px 14px 16px; margin-bottom:30px}
   }
 </style>
 </head>
@@ -171,6 +206,21 @@
       <span>육아 현대판타지</span>
     </div>
   </header>
+
+  <section class="teaser" aria-labelledby="teaser-title">
+    <p class="teaser-kicker">SHORT DRAMA · 00:30</p>
+    <h2 id="teaser-title">🎬 30초 실사 웹드라마 티저</h2>
+    <div class="teaser-frame">
+      <video controls playsinline preload="metadata"
+        poster="../assets/videos/hunter-drama-ep01-shorts-30s-poster.jpg"
+        width="720" height="1280"
+        aria-label="1화 30초 실사 웹드라마 티저 영상">
+        <source src="../assets/videos/hunter-drama-ep01-shorts-30s.mp4" type="video/mp4">
+        이 브라우저에서는 영상이 재생되지 않습니다. <a href="../assets/videos/hunter-drama-ep01-shorts-30s.mp4">영상 파일 열기</a>
+      </video>
+    </div>
+    <p class="teaser-cap">시스템이 오랜 침묵 끝에 재접속한 밤. 102일 차 원더윅스, 그 30초.</p>
+  </section>
 
   <div class="article-body novel-body">
 
